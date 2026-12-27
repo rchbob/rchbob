@@ -1,0 +1,210 @@
+
+import os
+import json
+import html
+import urllib.request
+import urllib.error
+
+from urllib.parse import quote
+
+USERNAME = "rchbob"
+README_FILE = "README.md"
+
+START = "<!-- PROJECTS:START -->"
+END = "<!-- PROJECTS:END -->"
+
+
+def get_repositories():
+
+    repositories = []
+    page = 1
+
+    token = os.getenv("GITHUB_TOKEN")
+
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "GitHub-Profile-Updater"
+    }
+
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+
+    while True:
+
+        url = (
+            f"https://api.github.com/users/{USERNAME}/repos"
+            f"?type=owner&per_page=100&page={page}"
+        )
+
+        request = urllib.request.Request(
+            url,
+            headers=headers
+        )
+
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                data = json.loads(
+                    response.read().decode("utf-8")
+                )
+
+        except urllib.error.HTTPError as error:
+            raise RuntimeError(
+                f"GitHub API error: {error.code}"
+            ) from error
+
+        except urllib.error.URLError as error:
+            raise RuntimeError(
+                f"Network error: {error.reason}"
+            ) from error
+
+        if not isinstance(data, list):
+            raise RuntimeError("Unexpected GitHub API response")
+
+        repositories.extend(data)
+
+        if len(data) < 100:
+            break
+
+        page += 1
+
+    return repositories
+
+
+def create_card(repo):
+
+    name = html.escape(repo["name"])
+    description = html.escape(
+        repo.get("description") or "No description provided."
+    )
+
+    language = html.escape(
+        repo.get("language") or "Not specified"
+    )
+
+    url = html.escape(repo["html_url"], quote=True)
+
+    stars = repo["stargazers_count"]
+    forks = repo["forks_count"]
+
+    language_badge = (
+        f"https://img.shields.io/badge/"
+        f"Language-{quote(language, safe='')}-2563EB"
+        f"?style=flat-square"
+    )
+
+    return f"""
+<td width="50%" valign="top">
+
+<h3><a href="{url}">📁 {name}</a></h3>
+
+<p>{description}</p>
+
+<p>
+<img src="{language_badge}" alt="Language"/>
+<img src="https://img.shields.io/github/stars/{USERNAME}/{quote(repo['name'], safe='')}?style=flat-square&color=2563EB" alt="Stars"/>
+<img src="https://img.shields.io/github/forks/{USERNAME}/{quote(repo['name'], safe='')}?style=flat-square&color=64748B" alt="Forks"/>
+</p>
+
+</td>
+"""
+
+
+def generate_projects(repositories):
+
+    projects = [
+        repo for repo in repositories
+        if not repo.get("fork", False)
+        and not repo.get("archived", False)
+        and repo["name"] != USERNAME
+    ]
+
+    projects.sort(
+        key=lambda repo: (
+            repo["stargazers_count"],
+            repo["updated_at"]
+        ),
+        reverse=True
+    )
+
+    if not projects:
+        return "No public projects available yet."
+
+    rows = []
+
+    for index in range(0, len(projects), 2):
+
+        left = create_card(projects[index])
+
+        right = (
+            create_card(projects[index + 1])
+            if index + 1 < len(projects)
+            else '<td width="50%"></td>'
+        )
+
+        rows.append(f"<tr>\n{left}\n{right}\n</tr>")
+
+    return (
+        '<table width="100%">\n'
+        + "\n".join(rows)
+        + "\n</table>"
+    )
+
+
+def update_readme(project_content):
+
+    with open(
+        README_FILE,
+        "r",
+        encoding="utf-8"
+    ) as file:
+        readme = file.read()
+
+    if START not in readme or END not in readme:
+        raise ValueError(
+            "PROJECTS markers are missing from README.md"
+        )
+
+    before, remaining = readme.split(START, 1)
+    _, after = remaining.split(END, 1)
+
+    updated_readme = (
+        before
+        + START
+        + "\n\n"
+        + project_content
+        + "\n\n"
+        + END
+        + after
+    )
+
+    if updated_readme == readme:
+        print("No README changes detected.")
+        return False
+
+    with open(
+        README_FILE,
+        "w",
+        encoding="utf-8"
+    ) as file:
+        file.write(updated_readme)
+
+    print("README updated successfully.")
+
+    return True
+
+
+def main():
+
+    print(f"Fetching repositories for {USERNAME}...")
+
+    repositories = get_repositories()
+
+    print(f"Found {len(repositories)} public repositories.")
+
+    projects = generate_projects(repositories)
+
+    update_readme(projects)
+
+
+if __name__ == "__main__":
+    main()
