@@ -21,7 +21,7 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top"><h3>Role fit</h3><p>Backend and systems engineer · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>3 repositories · 2 stars</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>3 repositories · 3 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>15 contributions · 5 active days</p></td>
 </tr>
 </table>
@@ -32,9 +32,6 @@
 
 <table width="100%">
 <tr>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>15</strong><br /><sub>Contributions</sub></td>
 <td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
 </tr>
 </table>
