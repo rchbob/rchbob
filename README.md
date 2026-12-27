@@ -1,154 +1,122 @@
 
 <div align="center">
 
-# Boubekeur Rachef
+<img src="assets/header.svg" width="100%" alt="Boubekeur Rachef - Engineering Portfolio"/>
 
-Engineering student in QHSE & Industrial Risk Management (ENP Algiers).
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-rchbob-181717?style=for-the-badge&logo=github)](https://github.com/rchbob)
+**Engineering student in QHSE & Industrial Risk Management (ENP Algiers).**
+
+<br/>
+
+<a href="https://github.com/rchbob">
+  <img src="https://img.shields.io/badge/GitHub-rchbob-172B4D?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/rchbob?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Explore-2563EB?style=flat-square&logo=github"/>
+</a>
 
 </div>
 
 ---
 
-<details open>
-<summary><b>🚀 Projects & Repositories</b></summary>
+## About
 
-<br>
+Engineering student interested in industrial risk management, digital solutions and software development.
+
+I work on projects combining engineering, programming and practical industrial applications.
+
+---
+
+## Projects
+
+<div align="center">
 
 <!-- PROJECTS:START -->
-Projects are being updated automatically.
+Projects are automatically updated from my public GitHub repositories.
 <!-- PROJECTS:END -->
 
-<br>
+</div>
 
 <div align="center">
 
-[![All Repositories](https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/rchbob?tab=repositories)
+<a href="https://github.com/rchbob?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_All_Projects-Visit_GitHub-172B4D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
-
-</details>
 
 ---
 
-<details open>
-<summary><b>💻 Tech Stack</b></summary>
-
-<br>
+## Technical Skills
 
 <div align="center">
 
-### Programming & Development
+**Programming & Development**
 
-<a href="https://www.python.org/">
-<img src="https://skillicons.dev/icons?i=python" height="50" alt="Python"/>
-</a>
-<a href="https://www.mathworks.com/products/matlab.html">
-<img src="https://skillicons.dev/icons?i=matlab" height="50" alt="MATLAB"/>
-</a>
-<a href="https://www.mysql.com/">
-<img src="https://skillicons.dev/icons?i=mysql" height="50" alt="MySQL"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-<img src="https://skillicons.dev/icons?i=html" height="50" alt="HTML"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
-<img src="https://skillicons.dev/icons?i=css" height="50" alt="CSS"/>
-</a>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="42" alt="Python"/></a>
+<a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab" height="42" alt="MATLAB"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="42" alt="HTML"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="42" alt="CSS"/></a>
 
-### Design
+**Database**
 
-<a href="https://www.figma.com/">
-<img src="https://skillicons.dev/icons?i=figma" height="50" alt="Figma"/>
-</a>
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="42" alt="MySQL"/></a>
 
-### Tools
+**Design**
 
-<a href="https://code.visualstudio.com/">
-<img src="https://skillicons.dev/icons?i=vscode" height="50" alt="VS Code"/>
-</a>
-<a href="https://git-scm.com/">
-<img src="https://skillicons.dev/icons?i=git" height="50" alt="Git"/>
-</a>
-<a href="https://github.com/">
-<img src="https://skillicons.dev/icons?i=github" height="50" alt="GitHub"/>
-</a>
+<a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" height="42" alt="Figma"/></a>
+
+**Development Tools**
+
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="42" alt="VS Code"/></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="42" alt="Git"/></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub"/></a>
 
 </div>
-</details>
 
 ---
 
-<details open>
-<summary><b>📊 GitHub Statistics</b></summary>
-
-<br>
+## GitHub Statistics
 
 <div align="center">
 
 <a href="https://github.com/rchbob">
-<img src="https://github-readme-stats.vercel.app/api?username=rchbob&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rchbob&show_icons=true&include_all_commits=true&theme=default&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=334155&bg_color=FFFFFF"/>
 </a>
 
 <a href="https://github.com/rchbob">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rchbob&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rchbob&layout=compact&theme=default&hide_border=true&title_color=2563EB&text_color=334155&bg_color=FFFFFF"/>
 </a>
 
 </div>
-
-<br>
-
-<div align="center">
-
-<a href="https://github.com/rchbob">
-<img src="https://streak-stats.demolab.com?user=rchbob&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</a>
-
-</div>
-
-</details>
 
 ---
 
-<details>
-<summary><b>🔥 Contribution Activity</b></summary>
-
-<br>
+## Contribution Activity
 
 <div align="center">
 
 <a href="https://github.com/rchbob">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rchbob&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rchbob&bg_color=ffffff&color=334155&line=2563eb&point=1d4ed8&area=true&hide_border=true" alt="Contribution graph"/>
 </a>
 
 </div>
-
-</details>
 
 ---
 
-<details>
-<summary><b>🤝 Connect With Me</b></summary>
-
-<br>
-
 <div align="center">
 
 <a href="https://github.com/rchbob">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-172B4D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/boubekeur-rachef-aaa53b421/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
-
-</details>
-
-<div align="center">
+<br/><br/>
 
 <sub>Boubekeur Rachef · ENP Algiers</sub>
+
+<br/>
+
+<sub>Engineering · Technology · Industrial Risk Management</sub>
 
 </div>
