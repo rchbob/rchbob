@@ -10,6 +10,7 @@
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Algeria,Bejaia city · Building at National Polytechnic School (Algeria)</sub></p>
 <p><a href="https://github.com/rchbob">GitHub</a></p>
+  <a href="https://www.linkedin.com/in/boubekeur-rachef-aaa53b421/" target="_blank">LinkedIn</a>
 </td>
 </tr>
 </table>
@@ -19,7 +20,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Python</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Backend and systems engineer · Python</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>3 repositories · 2 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>15 contributions · 5 active days</p></td>
 </tr>
@@ -101,6 +102,7 @@
 <tr>
 <td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
 <td width="38%" valign="middle" align="right"><a href="https://github.com/rchbob">GitHub</a></td>
+<td width="38%" valign="middle" align="right"><a href="https://www.linkedin.com/in/boubekeur-rachef-aaa53b421/" target="_blank">LinkedIn</a></td>
 </tr>
 </table>
 
