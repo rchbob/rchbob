@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <table width="100%">
@@ -9,7 +10,10 @@
 <p>Engineering student in QHSE &amp; Industrial Risk Management (ENP Algiers), building useful platforms for engineers.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Algeria,Bejaia city · Building at National Polytechnic School (Algeria)</sub></p>
-<p><a href="https://github.com/rchbob">GitHub</a></p>
+<p>
+<a href="https://github.com/rchbob">GitHub</a> ·
+<a href="https://www.linkedin.com/in/boubekeur-rachef-aaa53b421/">LinkedIn</a>
+</p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/204414722?u=ade6df3f16607a054ec8036808f481d4440f041f&amp;v=4" width="180" alt="Boubekeur Rachef GitHub avatar" />
@@ -83,6 +87,21 @@
 </picture>
 </p>
 
+<p align="center">
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+<img src="https://skillicons.dev/icons?i=html" height="45" alt="HTML"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+<img src="https://skillicons.dev/icons?i=css" height="45" alt="CSS"/>
+</a>
+<a href="https://www.mysql.com/">
+<img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL"/>
+</a>
+<a href="https://www.figma.com/">
+<img src="https://skillicons.dev/icons?i=figma" height="45" alt="Figma"/>
+</a>
+</p>
+
 <table width="100%">
 <tr>
 <td width="100%" align="center"><strong>Python</strong><br /><sub>100% of public code</sub></td>
@@ -103,7 +122,10 @@
 <table width="100%">
 <tr>
 <td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/rchbob">GitHub</a></td>
+<td width="38%" valign="middle" align="right">
+<a href="https://github.com/rchbob">GitHub</a> ·
+<a href="https://www.linkedin.com/in/boubekeur-rachef-aaa53b421/">LinkedIn</a>
+</td>
 </tr>
 </table>
 
