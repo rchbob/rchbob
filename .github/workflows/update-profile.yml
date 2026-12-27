@@ -1,7 +1,7 @@
 
 name: Update GitHub profile README
 
-on:
+"on":
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
@@ -12,13 +12,10 @@ permissions:
 jobs:
   update-readme:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
 
