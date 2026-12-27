@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · rchbob</sub></p>
 <h1>Boubekeur Rachef</h1>
-<h2>Backend or systems engineer</h2>
+<h2>Backend and systems engineer</h2>
 <p>Engineering student in QHSE &amp; Industrial Risk Management (ENP Algiers), building useful platforms for engineers.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Algeria,Bejaia city · Building at National Polytechnic School (Algeria)</sub></p>
