@@ -7,7 +7,7 @@
 <p align="center"><a href="https://github.com/rchbob">GitHub</a></p>
 
 <details open>
-<summary><b>📌 Top projects</b></summary>
+<summary><b> Top projects</b></summary>
 <br/>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </details>
 
 <details>
-<summary><b>🧰 Stack</b></summary>
+<summary><b> Stack</b></summary>
 <br/>
 
 <p align="center">
@@ -31,7 +31,7 @@
 </details>
 
 <details>
-<summary><b>📊 By the numbers</b></summary>
+<summary><b> By the numbers</b></summary>
 <br/>
 
 <b>3</b> public repositories, <b>2</b> stars, <b>15</b> contributions in the last year, a longest streak of <b>3</b> days and <b>0</b> followers.
@@ -43,7 +43,7 @@
 </details>
 
 <details>
-<summary><b>🟩 Activity</b></summary>
+<summary><b> Activity</b></summary>
 <br/>
 
 <p align="center">
@@ -53,7 +53,7 @@
 </details>
 
 <details>
-<summary><b>👋 Say hello</b></summary>
+<summary><b> Say hello</b></summary>
 <br/>
 
 <p align="center">
