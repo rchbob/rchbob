@@ -11,9 +11,6 @@
 <p><sub>Based in Algeria,Bejaia city · Building at National Polytechnic School (Algeria)</sub></p>
 <p><a href="https://github.com/rchbob">GitHub</a></p>
 </td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/204414722?u=ade6df3f16607a054ec8036808f481d4440f041f&amp;v=4" width="180" alt="Boubekeur Rachef GitHub avatar" />
-</td>
 </tr>
 </table>
 </div>
