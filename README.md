@@ -2,7 +2,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=rchbob&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F204414722%3Fu%3Dade6df3f16607a054ec8036808f481d4440f041f%26v%3D4" alt="rchbob hero visual" />
 </p>
 
-<p align="center"><b>Boubekeur Rachef</b> · Backend or systems engineer<br/><sub>Engineering student in QHSE &amp; Industrial Risk Management (ENP Algiers), building useful platforms for engineers.</sub></p>
+<p align="center"><b>Boubekeur Rachef</b> · Backend or systems engineer<br/><sub>Engineering student in QHSE &amp; Industrial Risk Management (ENP Algiers).</sub></p>
 
 <p align="center"><a href="https://github.com/rchbob">GitHub</a></p>
 
