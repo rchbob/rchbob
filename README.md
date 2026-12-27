@@ -12,29 +12,21 @@ Engineering student in QHSE & Industrial Risk Management (ENP Algiers).
 ---
 
 <details open>
-<summary><b>🚀 Top Projects</b></summary>
+<summary><b>🚀 Projects & Repositories</b></summary>
+
+<br>
+
+<!-- PROJECTS:START -->
+Projects are being updated automatically.
+<!-- PROJECTS:END -->
 
 <br>
 
 <div align="center">
 
-<a href="https://github.com/rchbob/EVRP-tool">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=rchbob&repo=EVRP-tool&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/rchbob/sds-chemical-stock-manager">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=rchbob&repo=sds-chemical-stock-manager&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/rchbob/rchbob">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=rchbob&repo=rchbob&theme=tokyonight&hide_border=true" />
-</a>
+[![All Repositories](https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/rchbob?tab=repositories)
 
 </div>
-
-- **[EVRP-tool](https://github.com/rchbob/EVRP-tool)** — Interactive Python & Streamlit application for industrial QHSE risk assessment (EVRP).
-- **[sds-chemical-stock-manager](https://github.com/rchbob/sds-chemical-stock-manager)** — QHSE SDS & Inventory Manager, developed with Python and Streamlit.
-- **[rchbob](https://github.com/rchbob/rchbob)** — Personal GitHub profile.
 
 </details>
 
@@ -84,12 +76,11 @@ Engineering student in QHSE & Industrial Risk Management (ENP Algiers).
 </a>
 
 </div>
-
 </details>
 
 ---
 
-<details>
+<details open>
 <summary><b>📊 GitHub Statistics</b></summary>
 
 <br>
@@ -97,11 +88,21 @@ Engineering student in QHSE & Industrial Risk Management (ENP Algiers).
 <div align="center">
 
 <a href="https://github.com/rchbob">
-<img src="https://github-readme-stats.vercel.app/api?username=rchbob&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=rchbob&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub statistics"/>
 </a>
 
 <a href="https://github.com/rchbob">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rchbob&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rchbob&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages"/>
+</a>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/rchbob">
+<img src="https://streak-stats.demolab.com?user=rchbob&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 </a>
 
 </div>
@@ -118,7 +119,7 @@ Engineering student in QHSE & Industrial Risk Management (ENP Algiers).
 <div align="center">
 
 <a href="https://github.com/rchbob">
-<img src="https://streak-stats.demolab.com?user=rchbob&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rchbob&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph"/>
 </a>
 
 </div>
@@ -135,7 +136,11 @@ Engineering student in QHSE & Industrial Risk Management (ENP Algiers).
 <div align="center">
 
 <a href="https://github.com/rchbob">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/boubekeur-rachef-aaa53b421/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
@@ -144,6 +149,6 @@ Engineering student in QHSE & Industrial Risk Management (ENP Algiers).
 
 <div align="center">
 
-<sub> Boubekeur Rachef · Engineering student at ENP Algiers </sub>
+<sub>Boubekeur Rachef · ENP Algiers</sub>
 
 </div>
